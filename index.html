@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayus Sports - Live Cricket</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+}
+
+header {
+    background: #111827;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: orange;
+}
+
+nav {
+    background: #1f2937;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+.match-card {
+    background: #1e293b;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.match-card:hover {
+    transform: scale(1.02);
+    background: #243447;
+}
+
+.match-title {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.score {
+    font-size: 24px;
+    color: #22c55e;
+    margin-bottom: 5px;
+}
+
+.status {
+    font-size: 14px;
+    color: #facc15;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #111827;
+    margin-top: 40px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+🏏 Ayus Sports - Live Cricket
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Live Matches</a>
+<a href="#">Points Table</a>
+<a href="#">News</a>
+</nav>
+
+<div class="container">
+
+<div class="match-card">
+    <div class="match-title">IND vs AUS</div>
+    <div class="score">145/3 (15.2 Overs)</div>
+    <div class="status">India Batting</div>
+</div>
+
+<div class="match-card">
+    <div class="match-title">ENG vs NZ</div>
+    <div class="score">210/6 (20 Overs)</div>
+    <div class="status">England won by 15 runs</div>
+</div>
+
+<div class="match-card">
+    <div class="match-title">PAK vs SA</div>
+    <div class="score">98/2 (12 Overs)</div>
+    <div class="status">Pakistan need 75 runs in 48 balls</div>
+</div>
+
+</div>
+
+<footer>
+© 2026 Ayus Sports | All Rights Reserved
+</footer>
+
+</body>
+</html>
